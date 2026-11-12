@@ -1,0 +1,8 @@
+SilverStripe\Control\Director:
+  rules:
+    'anmeldung//$ID!': 'app\Seminars\SeminarAnmeldungController'
+    'danke-fuer-die-anmeldung': 'app\Seminars\SeminarAnmeldungThanksPageController'
+    'danke-fuer-die-anfrage': 'app\Contact\ContactThanksPageController'
+    'import-events': 'app\CronJob\ImportEventsController'
+    'datenweitergabe': 'app\ConsentForm\ConsentFormController'
+    'danke-zur-freigabe': 'app\ConsentForm\ConsentThanksPageController'

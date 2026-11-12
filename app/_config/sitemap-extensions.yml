@@ -1,0 +1,17 @@
+---
+Name: riz-up-sitemap-extensions
+After:
+  - '#googlesitemaps'
+---
+Wilr\GoogleSitemaps\Control\GoogleSitemapController:
+  extensions:
+    - SeminarGoogleSitemapControllerExtension
+
+SeminarHolder:
+  extensions:
+    - SeminarSitemapPriorityExtension
+
+SeminarPage:
+  extensions:
+    - SeminarSitemapPriorityExtension
+  frequency: 'daily'
