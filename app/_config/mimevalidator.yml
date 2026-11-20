@@ -1,6 +1,6 @@
 ---
 Name: app-mimeuploadvalidator
-After: '#mimeuploadvalidator'
+After: '#mimevalidator'
 Only:
   moduleexists: 'silverstripe/mimevalidator'
 ---
