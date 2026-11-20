@@ -2,7 +2,7 @@
 
 namespace {
 
-    use SilverStripe\ORM\GroupedList;
+    use SilverStripe\Model\List\GroupedList;
 
     class SeminarHolderController extends PageController
     {

@@ -80,10 +80,10 @@ class SeminarSitemapPriorityExtension extends Extension
         $date = date('Y-m-d H:i:s');
 
         $created = new DBDatetime();
-        $created->value = ($this->owner->Created) ? $this->owner->Created : $date;
+        $created->setValue(($this->owner->Created) ? $this->owner->Created : $date);
 
         $now = new DBDatetime();
-        $now->value = $date;
+        $now->setValue($date);
 
         $versions = ($this->owner->Version) ? $this->owner->Version : 1;
 

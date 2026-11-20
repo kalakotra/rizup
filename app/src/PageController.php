@@ -5,12 +5,12 @@ namespace {
     use SilverStripe\CMS\Controllers\ContentController;
     use SilverStripe\View\Requirements;
     use SilverStripe\View\SSViewer;
-    use SilverStripe\ORM\GroupedList;
+    use SilverStripe\Model\List\GroupedList;
     use SilverStripe\ORM\FieldType\DBField;
     use SilverStripe\Forms\Form;
     use SilverStripe\Forms\FieldList;
     use SilverStripe\Forms\FormAction;
-    use SilverStripe\Forms\RequiredFields;
+    use SilverStripe\Forms\Validation\RequiredFieldsValidator;
     use SilverStripe\Forms\CheckboxField;
     use SilverStripe\Forms\EmailField;
     use SilverStripe\Forms\TextField;
@@ -177,7 +177,7 @@ namespace {
                 CheckboxField::create("Datenschutz", DBField::create_field("HTMLText", "Ich akzeptiere die <a href='datenschutz/' target='_blank'>Datenschutzerklärung</a>."))
             );
 
-            $validator = RequiredFields::create(["Email", "Datenschutz"]);
+            $validator = RequiredFieldsValidator::create(["Email", "Datenschutz"]);
 
             $actions = FieldList::create(
                 FormAction::create('newsletterFormSubmit', "JETZT ANMELDEN")->addExtraClass("btn btn-primary px-5")
@@ -221,7 +221,7 @@ namespace {
                 LiteralField::create("grid3", '</div></div>')
             );
 
-            $validator = RequiredFields::create(["SearchWord"]);
+            $validator = RequiredFieldsValidator::create(["SearchWord"]);
 
             $actions = FieldList::create(
                 
@@ -260,7 +260,7 @@ namespace {
                     }
 
                     $myAPICheck = @file_get_contents("https://maps.googleapis.com/maps/api/geocode/json?address=".str_replace($what, $with, $loc->Address).",".str_replace($what, $with, $loc->City)."&sensor=true&key=AIzaSyCUU-EKYLKYHcJu7m-0rZEQzh6UeN5dDYU");
-                    $myAPIReturn = Convert::json2array($myAPICheck);
+                    $myAPIReturn = json_decode((string) $myAPICheck, true);
 
                     if ($loc->GoogleMapLatitude != "") {
                         $myAPIReturn['results'][0]['geometry']['location']['lat'] = $loc->GoogleMapLatitude;

@@ -6,7 +6,7 @@ namespace {
     use SilverStripe\Forms\Form;
     use SilverStripe\Forms\FieldList;
     use SilverStripe\Forms\FormAction;
-    use SilverStripe\Forms\RequiredFields;
+    use SilverStripe\Forms\Validation\RequiredFieldsValidator;
     use SilverStripe\Forms\TextField;
     use SilverStripe\Forms\TextareaField;
     use SilverStripe\Forms\DropdownField;
@@ -74,7 +74,7 @@ namespace {
                 FormAction::create('submitContactForm', _t("PAGE.FooterContactSend","Formular absenden"))->addExtraClass("btn btn-primary w-100 rounded-3")
             );
 
-            $validator = RequiredFields::create(['Vorname', 'Nachname', 'Address', 'Postleitzahl','Telefon', 'Ort', 'Email']);
+            $validator = RequiredFieldsValidator::create(['Vorname', 'Nachname', 'Address', 'Postleitzahl','Telefon', 'Ort', 'Email']);
             
             $form = Form::create($this, __FUNCTION__, $fields, $actions, $validator);
 
@@ -154,7 +154,7 @@ namespace {
                         'Title' => $this->Title
                     ];
 
-                    return $this->customise($myData)->renderWith("Page", "Page");
+                    return $this->customise($myData)->renderWith("Page");
                 }
             }
             return null;

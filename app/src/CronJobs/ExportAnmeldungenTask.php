@@ -1,21 +1,24 @@
 <?php
 
 use SilverStripe\Dev\BuildTask;
+use SilverStripe\PolyExecution\PolyOutput;
+use Symfony\Component\Console\Command\Command;
+use Symfony\Component\Console\Input\InputInterface;
 
 class ExportAnmeldungenTask extends BuildTask {
 
-    protected $title = 'Export Anmeldungen';
+    protected string $title = 'Export Anmeldungen';
     
-    protected $description = 'Exportiert alle Anmeldungen in eine CSV Datei';
+    protected static string $description = 'Exportiert alle Anmeldungen in eine CSV Datei';
 
-    private static $segment = 'ExportAnmeldungenTask';
+    protected static string $commandName = 'ExportAnmeldungenTask';
 
-    public function run($request) {
+    protected function execute(InputInterface $input, PolyOutput $output): int {
         $delimiter = '	';
     	//$filename = "/var/www/html/silverstripe-cache/anmeldungen.csv";
     	$filename = "/var/ftp-crm/data/anmeldungen.csv";
     	if (file_exists($filename)) {
-    		return false;
+                return Command::SUCCESS;
     	}
 
     	$content = '"1No"'.$delimiter.
@@ -79,6 +82,6 @@ class ExportAnmeldungenTask extends BuildTask {
     	$fp = fopen($filename,"wb");
 		fwrite($fp,$content);
 		fclose($fp);
-        return null;
+        return Command::SUCCESS;
     }
 }

@@ -7,7 +7,7 @@ namespace {
     use SilverStripe\Forms\Form;
     use SilverStripe\Forms\FieldList;
     use SilverStripe\Forms\FormAction;
-    use SilverStripe\Forms\RequiredFields;
+    use SilverStripe\Forms\Validation\RequiredFieldsValidator;
     use SilverStripe\Forms\LiteralField;
     use SilverStripe\Forms\HiddenField;
     use SilverStripe\Forms\TextField;
@@ -45,7 +45,7 @@ namespace {
             if (!$data) {
                 return $this->httpError(404, 'Termin nicht gefunden');
             }
-            return $this->owner->customise($data)->renderWith(['SeminarPage', 'Page']);
+            return $this->customise($data)->renderWith(['SeminarPage', 'Page']);
         }
 
         public function anmeldungForm() {
@@ -120,9 +120,9 @@ namespace {
                 }
 
                 if ($actTermin->TerminOrt == "ONLINE") {
-                    $validator = RequiredFields::create(["Vorname", "Nachname", "Adresse", "PLZ", "Ort", "Email", "Text", "Telefonnummer", "onlineTermin"]);
+                    $validator = RequiredFieldsValidator::create(["Vorname", "Nachname", "Adresse", "PLZ", "Ort", "Email", "Text", "Telefonnummer", "onlineTermin"]);
                 } else {
-                    $validator = RequiredFields::create(["Vorname", "Nachname", "Adresse", "PLZ", "Ort", "Email", "Text", "Telefonnummer"]);
+                    $validator = RequiredFieldsValidator::create(["Vorname", "Nachname", "Adresse", "PLZ", "Ort", "Email", "Text", "Telefonnummer"]);
                 }
 
                 
@@ -132,7 +132,7 @@ namespace {
                 
             } else {
                 $fields = FieldList::create();
-                $validator = RequiredFields::create();
+                $validator = RequiredFieldsValidator::create();
             }
 
             $actions = FieldList::create(
@@ -196,7 +196,7 @@ namespace {
                         'Content' => DBField::create_field("HTMLText", $config->SeminarTextAfterSubmit )
                     ];
 
-                    return $this->owner->customise($data)->renderWith(['Page', 'Page']);
+                    return $this->customise($data)->renderWith(['Page', 'Page']);
 
                     //end of not workshop
                 }

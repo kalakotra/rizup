@@ -1,19 +1,19 @@
 <?php
 
 use SilverStripe\Dev\BuildTask;
+use SilverStripe\PolyExecution\PolyOutput;
+use Symfony\Component\Console\Input\InputInterface;
 use app\DynamicsAPIClient\DynamicsAPIClient;
 
 class ImportEventsTask extends BuildTask {
     
-    protected $title = 'Import Events Task';
+    protected string $title = 'Import Events Task';
     
-    protected $description = 'Import Events API data from Dynamics 365';
+    protected static string $description = 'Import Events API data from Dynamics 365';
 
-    private static $segment = 'ImportEventsTask';
+    protected static string $commandName = 'ImportEventsTask';
 
-    protected $enabled = true;
-
-    public function run($request) {
+    protected function execute(InputInterface $input, PolyOutput $output): int {
         // delete all termins older than three months
 
         $threeMonthsAgo = date('Y-m-d H:i:s', strtotime("now -3 month"));
