@@ -1,0 +1,24 @@
+{
+    "name": "silverstripe/widgets",
+    "description": "Local SilverStripe 6 port of silverstripe/widgets 3.x (upstream has no SilverStripe 6 release).",
+    "type": "silverstripe-vendormodule",
+    "version": "4.0.0",
+    "require": {
+        "php": "^8.3",
+        "silverstripe/vendor-plugin": "^3",
+        "silverstripe/framework": "^6",
+        "silverstripe/cms": "^6",
+        "silverstripe/versioned": "^3"
+    },
+    "extra": {
+        "expose": [
+            "client/dist"
+        ]
+    },
+    "autoload": {
+        "psr-4": {
+            "SilverStripe\\Widgets\\": "src/"
+        }
+    },
+    "license": "BSD-3-Clause"
+}
