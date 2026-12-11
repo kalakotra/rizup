@@ -27,7 +27,10 @@
         "jonom/focuspoint": "^6.0",
         "axllent/silverstripe-scaled-uploads": "^2.3",
         "silverstripe/widgets": "^4.0",
-        "silverstripe/crontask": "^4.0"
+        "silverstripe/crontask": "^4.0",
+        "kalakotra/silverstripe-aigateway": "^1.1",
+        "kalakotra/silverstripe-pageanalyzer": "^1.0",
+        "kalakotra/silverstripe-schemadata": "^2.0"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.3"
