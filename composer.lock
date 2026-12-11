@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9e8020b0660a3b29a9c677dc5c522e0a",
+    "content-hash": "dd989ad595e2b5b134ce4f80fab97a3b",
     "packages": [
         {
             "name": "axllent/silverstripe-meta-editor",
@@ -161,16 +161,16 @@
         },
         {
             "name": "axllent/silverstripe-scss",
-            "version": "2.1.2",
+            "version": "2.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/axllent/silverstripe-scss.git",
-                "reference": "0cf3bdf10eb61cbdf303c6037267aa7743bb6056"
+                "reference": "0559935041f916d57b0256f9041a7b2faf827098"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/axllent/silverstripe-scss/zipball/0cf3bdf10eb61cbdf303c6037267aa7743bb6056",
-                "reference": "0cf3bdf10eb61cbdf303c6037267aa7743bb6056",
+                "url": "https://api.github.com/repos/axllent/silverstripe-scss/zipball/0559935041f916d57b0256f9041a7b2faf827098",
+                "reference": "0559935041f916d57b0256f9041a7b2faf827098",
                 "shasum": ""
             },
             "require": {
@@ -205,9 +205,9 @@
             ],
             "support": {
                 "issues": "https://github.com/axllent/silverstripe-scss/issues",
-                "source": "https://github.com/axllent/silverstripe-scss/tree/2.1.2"
+                "source": "https://github.com/axllent/silverstripe-scss/tree/2.1.3"
             },
-            "time": "2025-03-21T02:55:16+00:00"
+            "time": "2026-11-25T03:36:58+00:00"
         },
         {
             "name": "bummzack/sortablefile",
@@ -3275,16 +3275,16 @@
         },
         {
             "name": "silverstripe/asset-admin",
-            "version": "3.3.1",
+            "version": "3.3.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/silverstripe/silverstripe-asset-admin.git",
-                "reference": "dee2131aa4e19ea637110da10235ca583375d6c1"
+                "reference": "0f80920f124b339eb30c39eae7535f654d31b649"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/silverstripe/silverstripe-asset-admin/zipball/dee2131aa4e19ea637110da10235ca583375d6c1",
-                "reference": "dee2131aa4e19ea637110da10235ca583375d6c1",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-asset-admin/zipball/0f80920f124b339eb30c39eae7535f654d31b649",
+                "reference": "0f80920f124b339eb30c39eae7535f654d31b649",
                 "shasum": ""
             },
             "require": {
@@ -3321,9 +3321,9 @@
             "description": "Asset management for the SilverStripe CMS",
             "support": {
                 "issues": "https://github.com/silverstripe/silverstripe-asset-admin/issues",
-                "source": "https://github.com/silverstripe/silverstripe-asset-admin/tree/3.3.1"
+                "source": "https://github.com/silverstripe/silverstripe-asset-admin/tree/3.3.2"
             },
-            "time": "2026-11-01T22:28:11+00:00"
+            "time": "2026-12-04T07:31:10+00:00"
         },
         {
             "name": "silverstripe/assets",
@@ -3787,16 +3787,16 @@
         },
         {
             "name": "silverstripe/htmleditor-tinymce",
-            "version": "1.2.0",
+            "version": "1.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/silverstripe/silverstripe-htmleditor-tinymce.git",
-                "reference": "3d7d2a3d5fc0176a1ede2272f6ef8e4e3ef239d9"
+                "reference": "e544cb9993a4df706d41774c1f2511d87f3e40b9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/silverstripe/silverstripe-htmleditor-tinymce/zipball/3d7d2a3d5fc0176a1ede2272f6ef8e4e3ef239d9",
-                "reference": "3d7d2a3d5fc0176a1ede2272f6ef8e4e3ef239d9",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-htmleditor-tinymce/zipball/e544cb9993a4df706d41774c1f2511d87f3e40b9",
+                "reference": "e544cb9993a4df706d41774c1f2511d87f3e40b9",
                 "shasum": ""
             },
             "require": {
@@ -3844,9 +3844,9 @@
             "description": "TinyMCE WYSIWYG for Silverstripe CMS",
             "support": {
                 "issues": "https://github.com/silverstripe/silverstripe-htmleditor-tinymce/issues",
-                "source": "https://github.com/silverstripe/silverstripe-htmleditor-tinymce/tree/1.2.0"
+                "source": "https://github.com/silverstripe/silverstripe-htmleditor-tinymce/tree/1.2.1"
             },
-            "time": "2026-09-20T15:52:49+00:00"
+            "time": "2026-12-03T21:30:07+00:00"
         },
         {
             "name": "silverstripe/login-forms",
@@ -4664,16 +4664,16 @@
         },
         {
             "name": "symbiote/silverstripe-gridfieldextensions",
-            "version": "5.2.2",
+            "version": "5.2.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/silverstripe/silverstripe-gridfieldextensions.git",
-                "reference": "a2d5f559f11ab1d5532ceecff2e3b638effe3711"
+                "reference": "dc3457e6ad9995fda0d4201f349d6ee570de9a05"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/silverstripe/silverstripe-gridfieldextensions/zipball/a2d5f559f11ab1d5532ceecff2e3b638effe3711",
-                "reference": "a2d5f559f11ab1d5532ceecff2e3b638effe3711",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-gridfieldextensions/zipball/dc3457e6ad9995fda0d4201f349d6ee570de9a05",
+                "reference": "dc3457e6ad9995fda0d4201f349d6ee570de9a05",
                 "shasum": ""
             },
             "require": {
@@ -4736,9 +4736,9 @@
             ],
             "support": {
                 "issues": "http://github.com/symbiote/silverstripe-gridfieldextensions/issues",
-                "source": "https://github.com/silverstripe/silverstripe-gridfieldextensions/tree/5.2.2"
+                "source": "https://github.com/silverstripe/silverstripe-gridfieldextensions/tree/5.2.4"
             },
-            "time": "2026-09-17T01:04:28+00:00"
+            "time": "2026-12-11T07:04:18+00:00"
         },
         {
             "name": "symfony/cache",
@@ -5976,93 +5976,6 @@
             "time": "2026-04-10T16:19:22+00:00"
         },
         {
-            "name": "symfony/polyfill-deepclone",
-            "version": "v1.44.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/symfony/polyfill-deepclone.git",
-                "reference": "cd7a13b7105f67b3a4c72fc1ba7809053804353a"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-deepclone/zipball/cd7a13b7105f67b3a4c72fc1ba7809053804353a",
-                "reference": "cd7a13b7105f67b3a4c72fc1ba7809053804353a",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=8.1"
-            },
-            "provide": {
-                "ext-deepclone": "*"
-            },
-            "suggest": {
-                "ext-deepclone": "For best performance"
-            },
-            "type": "library",
-            "extra": {
-                "thanks": {
-                    "url": "https://github.com/symfony/polyfill",
-                    "name": "symfony/polyfill"
-                }
-            },
-            "autoload": {
-                "files": [
-                    "bootstrap.php"
-                ],
-                "psr-4": {
-                    "Symfony\\Polyfill\\DeepClone\\": ""
-                },
-                "classmap": [
-                    "Resources/stubs"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Nicolas Grekas",
-                    "email": "p@tchwork.com"
-                },
-                {
-                    "name": "Symfony Community",
-                    "homepage": "https://symfony.com/contributors"
-                }
-            ],
-            "description": "Symfony polyfill for the deepclone extension",
-            "homepage": "https://symfony.com",
-            "keywords": [
-                "compatibility",
-                "deepclone",
-                "polyfill",
-                "portable",
-                "shim"
-            ],
-            "support": {
-                "source": "https://github.com/symfony/polyfill-deepclone/tree/v1.44.1"
-            },
-            "funding": [
-                {
-                    "url": "https://symfony.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/fabpot",
-                    "type": "github"
-                },
-                {
-                    "url": "https://github.com/nicolas-grekas",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-12-05T08:29:24+00:00"
-        },
-        {
             "name": "symfony/polyfill-intl-grapheme",
             "version": "v1.44.1",
             "source": {
@@ -6654,34 +6567,35 @@
         },
         {
             "name": "symfony/string",
-            "version": "v8.2.1",
+            "version": "v7.4.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "ff35e30c29ec3bccb8acf58e8b31f196596f0475"
+                "reference": "49f85cd69891fc6a9ec93d05370648cf508fed52"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/ff35e30c29ec3bccb8acf58e8b31f196596f0475",
-                "reference": "ff35e30c29ec3bccb8acf58e8b31f196596f0475",
+                "url": "https://api.github.com/repos/symfony/string/zipball/49f85cd69891fc6a9ec93d05370648cf508fed52",
+                "reference": "49f85cd69891fc6a9ec93d05370648cf508fed52",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.4.1",
-                "symfony/polyfill-ctype": "^1.8",
-                "symfony/polyfill-intl-grapheme": "^1.33",
-                "symfony/polyfill-intl-normalizer": "^1.0",
-                "symfony/polyfill-mbstring": "^1.0"
+                "php": ">=8.2",
+                "symfony/deprecation-contracts": "^2.5|^3.0",
+                "symfony/polyfill-ctype": "~1.8",
+                "symfony/polyfill-intl-grapheme": "~1.33",
+                "symfony/polyfill-intl-normalizer": "~1.0",
+                "symfony/polyfill-mbstring": "~1.0"
             },
             "conflict": {
                 "symfony/translation-contracts": "<2.5"
             },
             "require-dev": {
-                "symfony/emoji": "^7.4|^8.0",
-                "symfony/http-client": "^7.4|^8.0",
-                "symfony/intl": "^7.4|^8.0",
+                "symfony/emoji": "^7.1|^8.0",
+                "symfony/http-client": "^6.4|^7.0|^8.0",
+                "symfony/intl": "^6.4|^7.0|^8.0",
                 "symfony/translation-contracts": "^2.5|^3.0",
-                "symfony/var-exporter": "^7.4|^8.0"
+                "symfony/var-exporter": "^6.4|^7.0|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -6720,7 +6634,7 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v8.2.1"
+                "source": "https://github.com/symfony/string/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -6740,7 +6654,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-09T11:01:32+00:00"
+            "time": "2026-12-09T10:56:27+00:00"
         },
         {
             "name": "symfony/translation",
@@ -7030,27 +6944,26 @@
         },
         {
             "name": "symfony/var-exporter",
-            "version": "v8.2.0",
+            "version": "v7.4.22",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/var-exporter.git",
-                "reference": "928c131f248af2221532d33c389d06b4575e9b38"
+                "reference": "6c967db30708068f6eaedb6ed37973bd86de2241"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/var-exporter/zipball/928c131f248af2221532d33c389d06b4575e9b38",
-                "reference": "928c131f248af2221532d33c389d06b4575e9b38",
+                "url": "https://api.github.com/repos/symfony/var-exporter/zipball/6c967db30708068f6eaedb6ed37973bd86de2241",
+                "reference": "6c967db30708068f6eaedb6ed37973bd86de2241",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.4.1",
-                "symfony/deprecation-contracts": "^2.5|^3",
-                "symfony/polyfill-deepclone": "^1.43.1"
+                "php": ">=8.2",
+                "symfony/deprecation-contracts": "^2.5|^3"
             },
             "require-dev": {
-                "symfony/property-access": "^7.4|^8.0",
-                "symfony/serializer": "^7.4|^8.0",
-                "symfony/var-dumper": "^7.4|^8.0"
+                "symfony/property-access": "^6.4|^7.0|^8.0",
+                "symfony/serializer": "^6.4|^7.0|^8.0",
+                "symfony/var-dumper": "^6.4|^7.0|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -7075,12 +6988,11 @@
                     "homepage": "https://symfony.com/contributors"
                 }
             ],
-            "description": "Provides tools to export, instantiate, hydrate, clone and lazy-load PHP objects",
+            "description": "Allows exporting any serializable PHP data structure to plain PHP code",
             "homepage": "https://symfony.com",
             "keywords": [
                 "clone",
                 "construct",
-                "deep-clone",
                 "export",
                 "hydrate",
                 "instantiate",
@@ -7089,7 +7001,7 @@
                 "serialize"
             ],
             "support": {
-                "source": "https://github.com/symfony/var-exporter/tree/v8.2.0"
+                "source": "https://github.com/symfony/var-exporter/tree/v7.4.22"
             },
             "funding": [
                 {
@@ -7109,7 +7021,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-22T14:35:59+00:00"
+            "time": "2026-10-22T14:50:44+00:00"
         },
         {
             "name": "symfony/yaml",
@@ -7189,16 +7101,16 @@
         },
         {
             "name": "wilr/silverstripe-googlesitemaps",
-            "version": "4.1.1",
+            "version": "4.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wilr/silverstripe-googlesitemaps.git",
-                "reference": "b994f02fd39784094eb12fc18996de65c03770af"
+                "reference": "1ccd7216762a2cfe5f25a44a47d282b7ed0432fb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wilr/silverstripe-googlesitemaps/zipball/b994f02fd39784094eb12fc18996de65c03770af",
-                "reference": "b994f02fd39784094eb12fc18996de65c03770af",
+                "url": "https://api.github.com/repos/wilr/silverstripe-googlesitemaps/zipball/1ccd7216762a2cfe5f25a44a47d282b7ed0432fb",
+                "reference": "1ccd7216762a2cfe5f25a44a47d282b7ed0432fb",
                 "shasum": ""
             },
             "require": {
@@ -7210,7 +7122,7 @@
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.3",
-                "phpunit/phpunit": "^11",
+                "phpunit/phpunit": "^11.3",
                 "silverstripe/cms": "^6.0",
                 "silverstripe/errorpage": "^3",
                 "silverstripe/recipe-plugin": "^2",
@@ -7254,9 +7166,9 @@
             ],
             "support": {
                 "issues": "https://github.com/wilr/silverstripe-googlesitemaps/issues",
-                "source": "https://github.com/wilr/silverstripe-googlesitemaps/tree/4.1.1"
+                "source": "https://github.com/wilr/silverstripe-googlesitemaps/tree/4.2.1"
             },
-            "time": "2026-10-17T18:02:00+00:00"
+            "time": "2026-12-11T00:51:20+00:00"
         }
     ],
     "packages-dev": [
@@ -8910,5 +8822,8 @@
         "php": "^8.3"
     },
     "platform-dev": {},
+    "platform-overrides": {
+        "php": "8.3.7"
+    },
     "plugin-api-version": "2.9.0"
 }

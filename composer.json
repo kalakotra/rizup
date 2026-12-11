@@ -58,6 +58,9 @@
             "silverstripe/recipe-plugin": true,
             "silverstripe/vendor-plugin": true,
             "phpstan/extension-installer": true
+        },
+        "platform": {
+            "php": "8.3.7"
         }
     },
     "prefer-stable": true,

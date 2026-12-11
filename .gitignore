@@ -21,3 +21,6 @@
 *.neon
 rector.php
 phpstan.neon
+
+/packages/
+/testserver/
