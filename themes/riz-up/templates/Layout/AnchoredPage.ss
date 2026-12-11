@@ -2,10 +2,10 @@
 	<div class="container py-3 py-lg-5">
 		<div class="row justify-content-between">
 			<div class="col-12 pb-3 pb-lg-5">
-				<h1>$Title</h1>
+				<h1 data-aicheck>$Title</h1>
 			</div>
 			<div class="col-12 <% if $SideBarView && $SideBarView.Widgets.Count>0 %>col-lg-8<% end_if %>">
-				<div class="row">
+				<div class="row" data-aicheck>
 					<% if Picture %>
 						<div class="col-12 col-lg-4 py-3">
 							$Picture.ScaleMaxWidth(350)

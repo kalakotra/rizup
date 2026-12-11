@@ -54,7 +54,7 @@ class SeminarTermin extends DataObject {
 
 	private static $summary_fields = [
 		'Start.Nice' => 'Datum',
-		'TerminTitle' => 'Veranstaltung',
+		'TerminTitleWithFormMarker' => 'Veranstaltung',
 		'SeminarTitle' => 'Seminarname',
 		'SeminarPage.Title' => 'SeminarPage',
 		'AnsprechPartner.Title' => 'AnsprechPartner',
@@ -100,6 +100,16 @@ class SeminarTermin extends DataObject {
 
 	public function Title() {
 		return $this->TerminTitle; //SeminarPage()->Title;
+	}
+
+	/**
+	 * Termin title for the CMS list; marks termins without Dynamics form with (*)
+	 */
+	public function TerminTitleWithFormMarker() {
+		if ($this->DynamicsEventFormID == '') {
+			return $this->TerminTitle . ' (*)';
+		}
+		return $this->TerminTitle;
 	}
 
 	public function getMonthSort($title=0) {

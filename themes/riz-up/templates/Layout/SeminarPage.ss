@@ -68,7 +68,7 @@
 											<br />M <a href="tel://{$AnsprechPartner.Mobil}">$AnsprechPartner.Mobil</a>
 										<% end_if %>
 									</div>
-									<a href="mailto:<% if CustomEmail %>$CustomEmail<% else %>$AnsprechPartner.Email<% end_if %>" class="btn btn-primary w-75 text-uppercase"><% _t("ContactPersonWidget.WRITEEMAIL", "E-Mail schreiben") %></a>
+									<a href="mailto:<% if CustomEmail %>$CustomEmail<% else %>$AnsprechPartner.Email<% end_if %>" class="btn btn-primary w-75 text-uppercase"><%t ContactPersonWidget.WRITEEMAIL "E-Mail schreiben" %></a>
 								</div>
 							</div>
 						</div>

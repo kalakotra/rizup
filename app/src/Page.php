@@ -10,8 +10,11 @@ namespace {
     use Bummzack\SortableFile\Forms\SortableUploadField;
     use SilverStripe\Forms\TextField;
     use SilverStripe\Forms\HeaderField;
+    use SilverStripe\SiteConfig\SiteConfig;
+    use Kalakotra\SchemaData\SchemaProvider;
+    use Kalakotra\SchemaData\Schema\OrganizationSchema;
 
-    class Page extends SiteTree
+    class Page extends SiteTree implements SchemaProvider
     {
         private static $table_name = 'Page';
 
@@ -20,7 +23,8 @@ namespace {
             'ShowInMeta' => 'Boolean',
             'ShowNewsletterForm' => 'Boolean',
 
-            'PageSubtitle' => 'Varchar'
+            'PageSubtitle' => 'Varchar',
+            'MetaTitle' => 'Varchar'
         ];
 
         private static $has_one = [
@@ -71,6 +75,8 @@ namespace {
 
             $fields->addFieldToTab("Root.Main", TextField::create("PageSubtitle"), "Content");
 
+            $fields->addFieldToTab('Root.Main', TextField::create("MetaTitle"), "MetaDescription");
+
             $fields->addFieldsToTab("Root.Header", [
                 UploadField::create("HeaderImage"),
                 UploadField::create("HeaderImageMobile")
@@ -105,6 +111,31 @@ namespace {
                 }
             }
             
+        }
+
+        /**
+         * Schema.org JSON-LD (Organization) - injected into <head> by kalakotra/silverstripe-schemadata
+         */
+        public function getSchemaData(): array
+        {
+            $config = SiteConfig::current_site_config();
+
+            $address = array_filter([
+                '@type' => 'PostalAddress',
+                'streetAddress' => $config->OrganisationStreet,
+                'postalCode' => $config->OrganisationPostalCode,
+                'addressLocality' => $config->OrganisationCity,
+                'addressCountry' => 'AT'
+            ], fn($v) => !empty($v));
+
+            return (new OrganizationSchema(
+                name: $config->getOrganizationName(),
+                url:  $config->getOrganisationURL(),
+                logoUrl: $config->getOrganizationLogoURL(),
+                email: $config->getOrganizationContactPointEmail(),
+                phone: $config->getOrganizationContactPointPhone(),
+                address: $address
+            ))->getSchemaData();
         }
     }
 }

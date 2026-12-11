@@ -13,26 +13,6 @@
 //
 // Alternate buttons
 //
-/*
-@mixin button-variant-editor($background, $border, $hover-background: darken($background, 7.5%), $hover-border: darken($border, 10%), $active-background: darken($background, 10%), $active-border: darken($border, 12.5%)) {
-  color: color-yiq($hover-background);
-  @include gradient-bg($background);
-  border-color: $border;
-  @include box-shadow($btn-box-shadow);
-
-  @include hover() {
-    color: color-yiq($hover-background);
-    @include gradient-bg($hover-background);
-    border-color: $hover-border;
-  }
-}
-
-@each $color, $value in $theme-colors {
-  a.btn-#{$color} {
-    @include button-variant-editor($value, $value);
-  }
-}
-*/
 
 @mixin text-emphasis-variant($parent, $color, $ignore-warning: false) {
   #{$parent} {

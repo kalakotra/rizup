@@ -2,7 +2,7 @@
 <div class="row pb-3 pb-lg-5">
 	<div class="col-12">
 		<div class="bg-warning headerTopLine"></div>
-		<div class="h5 fw-bolder text-uppercase"><% _t("NoTopWidget.MoreInfo", "Weitere Informationen") %></div>
+		<div class="h5 fw-bolder text-uppercase"><%t NoTopWidget.MoreInfo "Weitere Informationen" %></div>
 	</div>
 	<div class="col-12">
 		<% if myFiles %>

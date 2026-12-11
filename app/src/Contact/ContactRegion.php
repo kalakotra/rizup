@@ -9,8 +9,11 @@ namespace {
 	use Symbiote\GridFieldExtensions\GridFieldOrderableRows;
 	use Symbiote\GridFieldExtensions\GridFieldEditableColumns;
 	use SilverStripe\Forms\GridField\GridFieldConfig_RelationEditor;
+	use SilverStripe\SiteConfig\SiteConfig;
+	use Kalakotra\SchemaData\SchemaProvider;
+	use Kalakotra\SchemaData\Schema\LocalBusinessSchema;
 
-    class ContactRegion extends ContactPage {
+    class ContactRegion extends ContactPage implements SchemaProvider {
 
     	private static $table_name = 'ContactRegion';
 
@@ -76,6 +79,56 @@ namespace {
 
     		return $fields; 
     	}
+
+		/**
+		 * Schema.org JSON-LD: LocalBusiness for this region with the main organisation as parentOrganization
+		 */
+		public function getSchemaData(): array
+		{
+			$config = SiteConfig::current_site_config();
+
+			$address = [];
+			$email = $phone = '';
+			if ($this->Location()->exists()) {
+				$locationData = $this->Location()->first();
+				$address = array_filter([
+					'@type' => 'PostalAddress',
+					'streetAddress' => $locationData?->Address ?? '',
+					'addressLocality' => $locationData?->cityWithoutPostalCode() ?? '',
+					'postalCode' => $locationData?->Postcode ?? '',
+					'addressCountry' => 'AT'
+				], fn($v) => !empty($v));
+
+				$email = $locationData?->Mail ?? '';
+				$phone = $locationData?->Telephone ?? '';
+			}
+
+			$logo = array_filter([
+				'@type' => 'ImageObject',
+				'url' => $config->getOrganizationLogoURL(),
+			], fn($v) => !empty($v));
+
+			$parentOrganization = array_filter([
+				'@type' => 'Organization',
+				'@id' => $config->getOrganisationURL() . '#organization',
+				'name' => $config->getOrganizationName(),
+				'url' => $config->getOrganisationURL(),
+				'logo' => $logo,
+				'email' => $config->getOrganizationContactPointEmail(),
+				'telephone' => $config->getOrganizationContactPointPhone(),
+			], fn($v) => !empty($v));
+
+			return (new LocalBusinessSchema(
+				context: true,
+				name: $config->getOrganizationName() . ' - ' . $this->Title,
+				address: $address,
+				email: $email,
+				phone: $phone,
+				url: $this->AbsoluteLink(),
+				logo: $config->getOrganizationLogoURL(),
+				parentOrganization: $parentOrganization
+			))->getSchemaData();
+		}
 
     }
 

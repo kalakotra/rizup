@@ -11,6 +11,6 @@
 				<% end_loop %>
 			</select>
 		</div>
-		<a href="kontakt/" class="btn btn-primary w-100"><% _t("ContactWidget.GetAppointmentTermin", "Beratungstermin vereinbaren") %></a>
+		<a href="kontakt/" class="btn btn-primary w-100"><%t ContactWidget.GetAppointmentTermin "Beratungstermin vereinbaren" %></a>
 	</div>
 </div>

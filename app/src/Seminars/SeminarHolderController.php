@@ -32,6 +32,9 @@ namespace {
         }
 
         public function getAllResults() {
+            // Shows only termins from now on (as on live).
+            // Testserver variant also kept termins visible one day after they started:
+            // ->where("Start>=NOW() - INTERVAL 1 DAY")
             return GroupedList::create(SeminarTermin::get()->exclude(["SeminarPageID" => 0, "DynamicsReadableID" => 0])->where("Start>=NOW()")->sort('Start'));
         }
     }

@@ -45,7 +45,7 @@ class ImportEventsTask extends BuildTask {
                 //SeminarTermin
 
                 // Hier können Sie die Logik zum Importieren der Events in Ihr System implementieren
-                echo "<pre>" . print_r($event, true) . "</pre>";
+                //echo "<pre>" . print_r($event, true) . "</pre>";
                 
                 $seminarTermin = $this->getOrCreateSeminarTermin($event['msevtmgt_readableeventid']);
                 $seminarTermin->DynamicsEventID = $event['msevtmgt_eventid'] ?? '';

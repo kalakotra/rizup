@@ -5,7 +5,7 @@
 		<p ><% if getLocale=en_US %>$Text_en<% else %>$Text<% end_if %></p>
 		<div class="decoratemeSelectHolderxyz">
 			<select name="bezirkxyz" id="bezirkxyz" class="decoratemexyz">
-				<option xyzonclick="jQuery('#myContact').attr('href', '/kontakt/');" data-data-value1=""><% _t("ContactWidget.ChooseBezirk", "Bitte wählen Sie Ihren Bezirk") %></option>
+				<option xyzonclick="jQuery('#myContact').attr('href', '/kontakt/');" data-data-value1=""><%t ContactWidget.ChooseBezirk "Bitte wählen Sie Ihren Bezirk" %></option>
 				<option data-value1="29" xyzonclick="window.location.href='/kontakt/amstetten?b=1<% if getLocale=en_US %>&locale=en_US<% end_if %>'" value='kontakt/amstetten?b=1<% if getLocale=en_US %>&locale=en_US<% end_if %>'>Amstetten</option>
 				<option data-value1="30" xyzonclick="window.location.href='/kontakt/baden?b=1<% if getLocale=en_US %>&locale=en_US<% end_if %>'" value='kontakt/baden?b=1<% if getLocale=en_US %>&locale=en_US<% end_if %>'>Baden</option>
 				<option data-value1="57" xyzonclick="window.location.href='/kontakt/bruck-leitha?b=1<% if getLocale=en_US %>&locale=en_US<% end_if %>'" value='kontakt/bruck-leitha?b=1<% if getLocale=en_US %>&locale=en_US<% end_if %>'>Bruck/Leitha</option>
@@ -31,6 +31,6 @@
 				<option data-value1="54" xyzonclick="window.location.href='/kontakt/zwettl?b=1<% if getLocale=en_US %>&locale=en_US<% end_if %>'" value='kontakt/zwettl?b=1<% if getLocale=en_US %>&locale=en_US<% end_if %>'>Zwettl</option>
 			</select>
 		</div>
-		<a href="kontakt/" class="bluebutton width100 animated" id="myContact"><% _t("ContactWidget.GetAppointmentTermin", "Beratungstermin vereinbaren") %></a>
+		<a href="kontakt/" class="bluebutton width100 animated" id="myContact"><%t ContactWidget.GetAppointmentTermin "Beratungstermin vereinbaren" %></a>
 	</div>
 </div>

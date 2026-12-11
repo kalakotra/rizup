@@ -18,6 +18,6 @@
 			M $AnsprechPartner.Mobil<br>
 		<% end_if %>
 		
-		<a href="mailto:<% if CustomEmail %>$CustomEmail<% else %>$AnsprechPartner.Email<% end_if %>" class="bluebutton width100"><% _t("ContactPersonWidget.WRITEEMAIL", "E-Mail schreiben") %></a>
+		<a href="mailto:<% if CustomEmail %>$CustomEmail<% else %>$AnsprechPartner.Email<% end_if %>" class="bluebutton width100"><%t ContactPersonWidget.WRITEEMAIL "E-Mail schreiben" %></a>
 	</div>
 </div>

@@ -17,6 +17,7 @@ class Location extends DataObject
 	private static $db = [
 		'Title' => 'Varchar(100)',
 		'City' => 'Varchar(100)',
+		'Postcode' => 'Varchar(20)',
 		'Address' => 'Varchar(100)',
 		'Telephone' => 'Varchar(100)',
 		'AdditionalAddress' => 'Varchar(100)',
@@ -44,6 +45,7 @@ class Location extends DataObject
 	private static $field_labels = [
 		'Title' => 'Titel',
 		'City' => 'Stadt',
+		'Postcode' => 'PLZ',
 		'Address' => 'Strasse',
 		'AdditionalAddress' => 'Adresszusatz',
 		'Telephone' => 'Telefon',
@@ -64,5 +66,16 @@ class Location extends DataObject
 		$fields->addFieldToTab("Root.Main", DropdownField::create("PinColor", "Category", ["00E64D" => "Co-Working Spaces", "FDF569"=>"Gründerzentren", "6991FD"=>"Beratungsbüros", "EA4335"=>"Other"] ));
 
 		return $fields;
+	}
+
+	/**
+	 * City without postal code (City field often contains "3100 St. Pölten")
+	 */
+	public function cityWithoutPostalCode(): string
+	{
+		if (!$this->Postcode) {
+			return trim((string) $this->City);
+		}
+		return trim(str_replace((string) $this->Postcode, '', (string) $this->City));
 	}
 }
