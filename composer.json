@@ -4,11 +4,8 @@
     "description": "The SilverStripe Framework Installer",
     "repositories": [
         {
-            "type": "path",
-            "url": "packages/silverstripe-widgets",
-            "options": {
-                "symlink": true
-            }
+            "type": "vcs",
+            "url": "https://github.com/kalakotra/silverstripe-widgets"
         }
     ],
     "require": {

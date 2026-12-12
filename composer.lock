@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "dd989ad595e2b5b134ce4f80fab97a3b",
+    "content-hash": "9c82656d2e73c0a7121582c6b9fe8ead",
     "packages": [
         {
             "name": "axllent/silverstripe-meta-editor",
@@ -4582,10 +4582,16 @@
         {
             "name": "silverstripe/widgets",
             "version": "4.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/kalakotra/silverstripe-widgets.git",
+                "reference": "ff3f2293af8af01cf94fd2c119b6306a25335e43"
+            },
             "dist": {
-                "type": "path",
-                "url": "packages/silverstripe-widgets",
-                "reference": "9d89465136a3f22a453f29cb611a20ed4a2d0034"
+                "type": "zip",
+                "url": "https://api.github.com/repos/kalakotra/silverstripe-widgets/zipball/ff3f2293af8af01cf94fd2c119b6306a25335e43",
+                "reference": "ff3f2293af8af01cf94fd2c119b6306a25335e43",
+                "shasum": ""
             },
             "require": {
                 "php": "^8.3",
@@ -4593,6 +4599,10 @@
                 "silverstripe/framework": "^6",
                 "silverstripe/vendor-plugin": "^3",
                 "silverstripe/versioned": "^3"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^11.3",
+                "squizlabs/php_codesniffer": "^3.7"
             },
             "type": "silverstripe-vendormodule",
             "extra": {
@@ -4602,17 +4612,29 @@
             },
             "autoload": {
                 "psr-4": {
-                    "SilverStripe\\Widgets\\": "src/"
+                    "SilverStripe\\Widgets\\": "src/",
+                    "SilverStripe\\Widgets\\Tests\\": "tests/"
                 }
             },
             "license": [
                 "BSD-3-Clause"
             ],
-            "description": "Local SilverStripe 6 port of silverstripe/widgets 3.x (upstream has no SilverStripe 6 release).",
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "authors": [
+                {
+                    "name": "Ingo Schommer",
+                    "email": "ingo@silverstripe.com"
+                }
+            ],
+            "description": "SilverStripe 6 port of silverstripe/widgets (upstream has no SilverStripe 6 release). Widgets are small pieces of functionality shown on the sidebar of your website.",
+            "keywords": [
+                "blog",
+                "silverstripe",
+                "widgets"
+            ],
+            "support": {
+                "source": "https://github.com/kalakotra/silverstripe-widgets/tree/4.0.0"
+            },
+            "time": "2026-12-12T21:44:06+00:00"
         },
         {
             "name": "sminnee/callbacklist",
