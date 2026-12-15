@@ -8,12 +8,7 @@
 /.ddev/
 /.vscode/
 /public/_graphql/
-/public/assets/_css/
-/public/assets/_tinymce/
-/public/assets/.protected/
-/public/assets/logos/
-/public/assets/Uploads
-/public/assets/Wettbewerbe-Bilder/
+/public/assets/
 
 *.sql
 *.sublime-workspace
